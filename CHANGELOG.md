@@ -3,6 +3,30 @@
 All notable changes to Random Muu(sic) are documented here. The version follows
 `pubspec.yaml`; releases are published on GitHub with the APK attached.
 
+## [0.0.29] - 2026-11-07
+
+The lyrics screen follows the music and can keep the screen awake.
+
+### Added
+
+- **Keep the screen on while reading lyrics**: a toggle in the lyrics app bar
+  stops the display from sleeping (handy for karaoke). The choice is stored in
+  the preferences and restored the next time; the wake lock is released as soon
+  as the lyrics screen is closed, so no other screen keeps the display awake.
+
+### Changed
+
+- The lyrics screen follows the queue when it is opened on the track that is
+  playing: the next track loads its own lyrics and title automatically. Opening
+  the lyrics of a specific track from a list still keeps that track on screen.
+
+### Fixed
+
+- The highlighted line no longer runs against the wrong track: it only follows
+  the track that is playing, nothing is highlighted before the first timed line
+  and the line widgets keep stable keys, so the auto-scroll does not rebuild the
+  whole list on every line.
+
 ## [0.0.28] - 2026-10-31
 
 Covers in the car, from a local provider.

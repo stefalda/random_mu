@@ -434,6 +434,12 @@ abstract class AppLocalizations {
   /// **'Playlist name'**
   String get playlistName;
 
+  /// No description provided for @keepScreenOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep the screen on'**
+  String get keepScreenOn;
+
   /// No description provided for @lyrics.
   ///
   /// In en, this message translates to:

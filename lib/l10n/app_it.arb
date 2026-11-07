@@ -70,6 +70,7 @@
   "newPlaylist": "Nuova playlist",
   "newPlaylistEllipsis": "Nuova playlist…",
   "playlistName": "Nome playlist",
+  "keepScreenOn": "Tieni lo schermo acceso",
   "lyrics": "Testo",
   "lyricsEmpty": "Nessun testo disponibile per questo brano.",
   "lyricsError": "Impossibile caricare il testo: {error}",

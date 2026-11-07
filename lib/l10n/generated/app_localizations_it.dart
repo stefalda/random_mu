@@ -181,6 +181,9 @@ class AppLocalizationsIt extends AppLocalizations {
   String get playlistName => 'Nome playlist';
 
   @override
+  String get keepScreenOn => 'Tieni lo schermo acceso';
+
+  @override
   String get lyrics => 'Testo';
 
   @override

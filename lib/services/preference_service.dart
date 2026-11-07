@@ -6,6 +6,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 class PreferenceService {
   static const String _playbackModeKey = 'playback_mode';
+  static const String _lyricsKeepScreenOnKey = 'lyrics_keep_screen_on';
 
   Future<void> storePlaybackMode(PlaybackMode mode) async {
     final pref = await SharedPreferences.getInstance();
@@ -17,6 +18,7 @@ class PreferenceService {
     final pref = await SharedPreferences.getInstance();
     return PlaybackMode.fromStorage(pref.getString(_playbackModeKey));
   }
+
   Future<void> storeLatestPlaylist(List<Song> songs) async {
     final pref = await SharedPreferences.getInstance();
     await pref.setStringList(
@@ -40,5 +42,17 @@ class PreferenceService {
   Future<int> retrieveCurrentPlayingSongIndex() async {
     final pref = await SharedPreferences.getInstance();
     return pref.getInt("songIndex") ?? 0;
+  }
+
+  /// Whether the lyrics screen should keep the display awake.
+  Future<void> storeLyricsKeepScreenOn(bool value) async {
+    final pref = await SharedPreferences.getInstance();
+    await pref.setBool(_lyricsKeepScreenOnKey, value);
+  }
+
+  /// The lyrics screen wake lock preference; off on a fresh install.
+  Future<bool> retrieveLyricsKeepScreenOn() async {
+    final pref = await SharedPreferences.getInstance();
+    return pref.getBool(_lyricsKeepScreenOnKey) ?? false;
   }
 }

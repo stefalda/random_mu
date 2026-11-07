@@ -70,6 +70,7 @@
   "newPlaylist": "New playlist",
   "newPlaylistEllipsis": "New playlist…",
   "playlistName": "Playlist name",
+  "keepScreenOn": "Keep the screen on",
   "lyrics": "Lyrics",
   "lyricsEmpty": "No lyrics available for this track.",
   "lyricsError": "Cannot load the lyrics: {error}",
